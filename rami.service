@@ -1,0 +1,12 @@
+[Unit]
+Description=RAMI System Service
+After=network.target
+
+[Service]
+User=root
+Group=root
+ExecStart=/home/jrrosenbum/RAMI/start_rami_system.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

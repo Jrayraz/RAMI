@@ -1,0 +1,24 @@
+# Deduplication Rules
+
+deduplication:
+  inline:
+    enabled: true
+    hash_algorithm: sha256
+    bloom_filter:
+      enabled: true
+      false_positive_rate: 0.01
+      max_entries: 1000000
+
+  postprocess:
+    enabled: true
+    scan_interval_seconds: 300
+    chunking:
+      method: cdc
+      min_chunk_size: 512
+      avg_chunk_size: 4096
+      max_chunk_size: 16384
+
+  index:
+    max_size_mb: 512
+    eviction_policy: lru
+    storage_path: /mnt/rami_pool

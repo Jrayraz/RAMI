@@ -1,0 +1,4140 @@
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.2Gi       1.7Gi       170Mi       1.0Gi       2.4Gi
+Swap:          3.6Gi       1.0Gi       2.6Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  1 1053440 1830316  21492 1076244 1644 1656  5405  2392 3411   23 14  9 41 37  0  0
+ 1  0 1053440 1830916  21492 1077448   44    0  1200     0 2969 4403  2  4 48 47  0  0
+ 0  1 1053440 1837272  21500 1078600   20    0  1160    96 2889 4349  2  5 46 47  0  0
+ 1  1 1053440 1850044  21548 1071808  108    0  1076   460 3245 4854  2  6 38 54  0  0
+ 0  1 1053440 1853536  21548 1072880    0    0  1132     0 2682 4017  1  4 48 47  0  0
+MemTotal:        3808112 kB
+MemFree:         1853536 kB
+MemAvailable:    2538308 kB
+Buffers:           21548 kB
+Cached:          1021364 kB
+SwapCached:       399712 kB
+Active:           676244 kB
+Inactive:         767144 kB
+Active(anon):     380264 kB
+Inactive(anon):   195848 kB
+Active(file):     295980 kB
+Inactive(file):   571296 kB
+Unevictable:       89664 kB
+Mlocked:           27444 kB
+SwapTotal:       3807228 kB
+SwapFree:        2753788 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:               848 kB
+Writeback:             0 kB
+AnonPages:        475588 kB
+Mapped:           774092 kB
+Shmem:            166792 kB
+KReclaimable:      51628 kB
+Slab:             199716 kB
+SReclaimable:      51628 kB
+SUnreclaim:       148088 kB
+KernelStack:       11984 kB
+PageTables:        44748 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711284 kB
+Committed_AS:    9757296 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       46456 kB
+VmallocChunk:          0 kB
+Percpu:             3936 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    26624 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      158076 kB
+DirectMap2M:     3835904 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 48962
+      nr_active_anon 95066
+      nr_inactive_file 142824
+      nr_active_file 73995
+      nr_unevictable 22416
+      nr_slab_reclaimable 12907
+      nr_slab_unreclaimable 37022
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 7413
+      workingset_refault_anon 311373
+      workingset_refault_file 363278
+      workingset_activate_anon 70578
+      workingset_activate_file 51373
+      workingset_restore_anon 57962
+      workingset_restore_file 42607
+      workingset_nodereclaim 13723
+      nr_anon_pages 118897
+      nr_mapped    193523
+      nr_file_pages 360656
+      nr_dirty     212
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     41698
+      nr_shmem_hugepages 13
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 524651
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   223743
+      nr_written   747453
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 536
+      nr_foll_pin_released 536
+      nr_kernel_stack 11984
+      nr_page_table_pages 11187
+      nr_sec_page_table_pages 0
+      nr_swapcached 99928
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3663
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1644, 3619, 3619, 3619)
+      nr_free_pages 3663
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     293
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   293
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 32
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 17
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     370642
+        boost    0
+        min      7642
+        low      9552
+        high     11462
+        spanned  1044480
+        present  470111
+        managed  442424
+        cma      0
+        protection: (0, 0, 1975, 1975, 1975)
+      nr_free_pages 370642
+      nr_zone_inactive_anon 17391
+      nr_zone_active_anon 17142
+      nr_zone_inactive_file 4418
+      nr_zone_active_file 8372
+      nr_zone_unevictable 9745
+      nr_zone_write_pending 1
+      nr_mlock     4
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     10919622
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   10919622
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3787
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 1524
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     89079
+        boost    0
+        min      9183
+        low      11478
+        high     13773
+        spanned  524288
+        present  524288
+        managed  505764
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 89079
+      nr_zone_inactive_anon 31571
+      nr_zone_active_anon 77924
+      nr_zone_inactive_file 138406
+      nr_zone_active_file 65623
+      nr_zone_unevictable 12671
+      nr_zone_write_pending 211
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     12880591
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2124
+      numa_local   12880591
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 4724
+              high:  5739
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 6410
+              high:  6615
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                71      page-faults                                                           
+                71      minor-faults                                                          
+                 0      major-faults                                                          
+
+       5.001991722 seconds time elapsed
+
+       0.000000000 seconds user
+       0.001841000 seconds sys
+
+
+./check_mem.sh: line 20: /usr/share/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /usr/share/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       2.1Gi       1.4Gi       213Mi       618Mi       1.5Gi
+Swap:          3.6Gi       1.7Gi       1.9Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 5  2 1780772 1430284  11296 622388 4060 3834  8774  5382 4644   31 26 11 23 40  0  0
+ 2  2 1780772 1429780  11304 623352  320    0   812   980 5907 22819 52 19 10 19  0  0
+ 7  1 1761060 1409368  11492 650208 22132    0 23516   348 8807 23916 56 24  5 15  0  0
+ 7  1 1756196 1378524  11552 672936 1488    0  4204     8 7724 16916 71 21  4  4  0  0
+ 5  0 1748772 1450092  11552 671092  288    0  1620     0 5918 18467 65 24  4  7  0  0
+MemTotal:        3808112 kB
+MemFree:         1454164 kB
+MemAvailable:    1634416 kB
+Buffers:           11552 kB
+Cached:           622244 kB
+SwapCached:       685728 kB
+Active:          1163676 kB
+Inactive:         540700 kB
+Active(anon):     926328 kB
+Inactive(anon):   413396 kB
+Active(file):     237348 kB
+Inactive(file):   127304 kB
+Unevictable:      184284 kB
+Mlocked:           27444 kB
+SwapTotal:       3807228 kB
+SwapFree:        2058456 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:              2496 kB
+Writeback:             0 kB
+AnonPages:       1228788 kB
+Mapped:           304756 kB
+Shmem:            260184 kB
+KReclaimable:      47840 kB
+Slab:             204840 kB
+SReclaimable:      47840 kB
+SUnreclaim:       157000 kB
+KernelStack:       15200 kB
+PageTables:        64948 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711284 kB
+Committed_AS:   22750984 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       49808 kB
+VmallocChunk:          0 kB
+Percpu:             3936 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    61440 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      158076 kB
+DirectMap2M:     3835904 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 103307
+      nr_active_anon 231540
+      nr_inactive_file 31826
+      nr_active_file 59379
+      nr_unevictable 46113
+      nr_slab_reclaimable 11960
+      nr_slab_unreclaimable 39250
+      nr_isolated_anon 147
+      nr_isolated_file 0
+      workingset_nodes 5933
+      workingset_refault_anon 2593154
+      workingset_refault_file 2963114
+      workingset_activate_anon 800888
+      workingset_activate_file 514845
+      workingset_restore_anon 758857
+      workingset_restore_file 443284
+      workingset_nodereclaim 123715
+      nr_anon_pages 307197
+      nr_mapped    76231
+      nr_file_pages 329881
+      nr_dirty     624
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     65046
+      nr_shmem_hugepages 30
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 4378772
+      nr_vmscan_immediate_reclaim 1
+      nr_dirtied   1725969
+      nr_written   6089285
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 556
+      nr_foll_pin_released 556
+      nr_kernel_stack 15176
+      nr_page_table_pages 16237
+      nr_sec_page_table_pages 0
+      nr_swapcached 171432
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3688
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1644, 3619, 3619, 3619)
+      nr_free_pages 3688
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     1677
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   1677
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 24
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     326738
+        boost    0
+        min      7642
+        low      9552
+        high     11462
+        spanned  1044480
+        present  470111
+        managed  442424
+        cma      0
+        protection: (0, 0, 1975, 1975, 1975)
+      nr_free_pages 326738
+      nr_zone_inactive_anon 34097
+      nr_zone_active_anon 32921
+      nr_zone_inactive_file 4416
+      nr_zone_active_file 10440
+      nr_zone_unevictable 13027
+      nr_zone_write_pending 78
+      nr_mlock     4
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     47084466
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   47084466
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 4717
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 2787
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     33174
+        boost    0
+        min      9183
+        low      11478
+        high     13773
+        spanned  524288
+        present  524288
+        managed  505764
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 33174
+      nr_zone_inactive_anon 69189
+      nr_zone_active_anon 198619
+      nr_zone_inactive_file 27410
+      nr_zone_active_file 48939
+      nr_zone_unevictable 33065
+      nr_zone_write_pending 546
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     55244392
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2124
+      numa_local   55244392
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 6130
+              high:  6776
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 5985
+              high:  6195
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                73      page-faults                                                           
+                72      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.005078757 seconds time elapsed
+
+       0.001174000 seconds user
+       0.001174000 seconds sys
+
+
+./check_mem.sh: line 20: /usr/share/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /usr/share/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.8Gi       1.7Gi       232Mi       652Mi       1.9Gi
+Swap:          3.6Gi       1.7Gi       1.9Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  1 1785704 1786080   9112 659272 4690 4264  9377  5768 4963   34 26 12 22 40  0  0
+ 0  1 1785704 1785828   9112 660628  160    0  1440     0 3158 4701  3  5 45 48  0  0
+ 0  1 1785704 1785324   9112 661808   88    0  1276     0 3063 4551  1  4 48 47  0  0
+ 0  2 1785448 1784568   9112 663376  416    0  2004   216 3562 5166  3  5 41 51  0  0
+ 0  2 1785448 1783812   9120 664556   72    0  1336    16 3245 5214  1  4 36 60  0  0
+MemTotal:        3808112 kB
+MemFree:         1783812 kB
+MemAvailable:    1971040 kB
+Buffers:            9120 kB
+Cached:           613320 kB
+SwapCached:       582528 kB
+Active:           758408 kB
+Inactive:         608988 kB
+Active(anon):     683284 kB
+Inactive(anon):   308040 kB
+Active(file):      75124 kB
+Inactive(file):   300948 kB
+Unevictable:      218156 kB
+Mlocked:           27444 kB
+SwapTotal:       3807228 kB
+SwapFree:        2021780 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:             11288 kB
+Writeback:             0 kB
+AnonPages:        934428 kB
+Mapped:           323988 kB
+Shmem:            237652 kB
+KReclaimable:      51236 kB
+Slab:             208516 kB
+SReclaimable:      51236 kB
+SUnreclaim:       157280 kB
+KernelStack:       14656 kB
+PageTables:        74332 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711284 kB
+Committed_AS:   20705008 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       49240 kB
+VmallocChunk:          0 kB
+Percpu:             3936 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    30720 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      158076 kB
+DirectMap2M:     3835904 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 77010
+      nr_active_anon 170800
+      nr_inactive_file 75237
+      nr_active_file 18781
+      nr_unevictable 54539
+      nr_slab_reclaimable 12809
+      nr_slab_unreclaimable 39320
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 10869
+      workingset_refault_anon 3581077
+      workingset_refault_file 3324529
+      workingset_activate_anon 1099280
+      workingset_activate_file 616561
+      workingset_restore_anon 1041405
+      workingset_restore_file 542297
+      workingset_nodereclaim 143773
+      nr_anon_pages 233607
+      nr_mapped    81018
+      nr_file_pages 301242
+      nr_dirty     2822
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     59413
+      nr_shmem_hugepages 15
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 5549057
+      nr_vmscan_immediate_reclaim 1
+      nr_dirtied   1910507
+      nr_written   7440014
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 560
+      nr_foll_pin_released 560
+      nr_kernel_stack 14656
+      nr_page_table_pages 18583
+      nr_sec_page_table_pages 0
+      nr_swapcached 145632
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3682
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1644, 3619, 3619, 3619)
+      nr_free_pages 3682
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     2934
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   2934
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 29
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     350341
+        boost    1536
+        min      9178
+        low      11088
+        high     12998
+        spanned  1044480
+        present  470111
+        managed  442424
+        cma      0
+        protection: (0, 0, 1975, 1975, 1975)
+      nr_free_pages 350341
+      nr_zone_inactive_anon 10318
+      nr_zone_active_anon 27230
+      nr_zone_inactive_file 6335
+      nr_zone_active_file 1943
+      nr_zone_unevictable 24771
+      nr_zone_write_pending 30
+      nr_mlock     4
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     55054717
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   55054717
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3406
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 3327
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     91930
+        boost    0
+        min      9183
+        low      11478
+        high     13773
+        spanned  524288
+        present  524288
+        managed  505764
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 91930
+      nr_zone_inactive_anon 66692
+      nr_zone_active_anon 143570
+      nr_zone_inactive_file 68902
+      nr_zone_active_file 16838
+      nr_zone_unevictable 29768
+      nr_zone_write_pending 2792
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     64202853
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2124
+      numa_local   64202853
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 1578
+              high:  5739
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 1986
+              high:  5928
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                72      page-faults                                                           
+                71      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.003705149 seconds time elapsed
+
+       0.000000000 seconds user
+       0.001968000 seconds sys
+
+
+./check_mem.sh: line 20: /usr/share/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /usr/share/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.4Gi       1.6Gi       275Mi       1.1Gi       2.2Gi
+Swap:          3.6Gi       1.8Gi       1.8Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  1 1902628 1643604   6260 1188480 4696 4280  9399  5764 4951   34 26 12 23 40  0  0
+ 1  1 1902372 1628484   6260 1193084 9148    0 11848     0 5648 7900 25 14 12 49  0  0
+ 0  2 1881380 1581152   6268 1216256 24332    0 25224   140 5546 7730 20 21  6 55  0  0
+ 0  2 1850404 1547132   6288 1253864 35492    0 42847  1712 5515 8396  5 48  7 40  0  0
+ 0  2 1828388 1526720   6296 1275736 25304    0 25304  3360 5411 6572  7 20 21 52  0  0
+MemTotal:        3808112 kB
+MemFree:         1526720 kB
+MemAvailable:    2219484 kB
+Buffers:            6296 kB
+Cached:          1225784 kB
+SwapCached:       335248 kB
+Active:          1002416 kB
+Inactive:         764520 kB
+Active(anon):     490048 kB
+Inactive(anon):   400780 kB
+Active(file):     512368 kB
+Inactive(file):   363740 kB
+Unevictable:       96688 kB
+Mlocked:           27444 kB
+SwapTotal:       3807228 kB
+SwapFree:        1978840 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:              6604 kB
+Writeback:          1912 kB
+AnonPages:        582924 kB
+Mapped:           978408 kB
+Shmem:            347220 kB
+KReclaimable:      49952 kB
+Slab:             207308 kB
+SReclaimable:      49952 kB
+SUnreclaim:       157356 kB
+KernelStack:       13968 kB
+PageTables:        70664 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711284 kB
+Committed_AS:   17940376 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       48552 kB
+VmallocChunk:          0 kB
+Percpu:             3936 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:     2048 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      158076 kB
+DirectMap2M:     3835904 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 100195
+      nr_active_anon 122512
+      nr_inactive_file 90935
+      nr_active_file 128092
+      nr_unevictable 24172
+      nr_slab_reclaimable 12488
+      nr_slab_unreclaimable 39339
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 7488
+      workingset_refault_anon 3709494
+      workingset_refault_file 3438509
+      workingset_activate_anon 1142328
+      workingset_activate_file 626828
+      workingset_restore_anon 1083690
+      workingset_restore_file 551984
+      workingset_nodereclaim 156672
+      nr_anon_pages 145731
+      nr_mapped    244602
+      nr_file_pages 391832
+      nr_dirty     1651
+      nr_writeback 478
+      nr_writeback_temp 0
+      nr_shmem     86805
+      nr_shmem_hugepages 1
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 5790934
+      nr_vmscan_immediate_reclaim 1
+      nr_dirtied   1960555
+      nr_written   7732628
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 564
+      nr_foll_pin_released 564
+      nr_kernel_stack 13968
+      nr_page_table_pages 17666
+      nr_sec_page_table_pages 0
+      nr_swapcached 83812
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3686
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1644, 3619, 3619, 3619)
+      nr_free_pages 3686
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 1
+      nr_zone_active_file 4
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     3019
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   3019
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 20
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     242651
+        boost    0
+        min      7642
+        low      9552
+        high     11462
+        spanned  1044480
+        present  470111
+        managed  442424
+        cma      0
+        protection: (0, 0, 1975, 1975, 1975)
+      nr_free_pages 242651
+      nr_zone_inactive_anon 66818
+      nr_zone_active_anon 37533
+      nr_zone_inactive_file 43802
+      nr_zone_active_file 25512
+      nr_zone_unevictable 7676
+      nr_zone_write_pending 28
+      nr_mlock     4
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     58103753
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   58103753
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3357
+              high:  7266
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 453
+              high:  14476
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     135343
+        boost    0
+        min      9183
+        low      11478
+        high     13773
+        spanned  524288
+        present  524288
+        managed  505764
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 135343
+      nr_zone_inactive_anon 33377
+      nr_zone_active_anon 84979
+      nr_zone_inactive_file 47132
+      nr_zone_active_file 102576
+      nr_zone_unevictable 16496
+      nr_zone_write_pending 2101
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     66253335
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2124
+      numa_local   66253335
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 753
+              high:  31610
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 1968
+              high:  31610
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                72      page-faults                                                           
+                72      minor-faults                                                          
+                 0      major-faults                                                          
+
+       5.002197304 seconds time elapsed
+
+       0.000000000 seconds user
+       0.001789000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.6Gi       1.8Gi       182Mi       634Mi       2.1Gi
+Swap:          3.6Gi       1.9Gi       1.7Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 0  1 1980728 1929096   2220 647132 4854 4281  9517  5775 4961   34 26 12 23 40  0  0
+ 1  0 1979960 1927864   2220 647264  792    0   792     0 1107 1470  2  2 90  6  0  0
+ 0  0 1979960 1927612   2220 647264  172    0   172   148  742  903  1  1 94  5  0  0
+ 0  0 1979448 1927360   2228 645220  564    0   568    40 1147 1447  2  2 89  7  0  0
+ 1  0 1979448 1927360   2228 645220    0    0     0     0  259  321  1  0 98  0  0  0
+MemTotal:        3808112 kB
+MemFree:         1927360 kB
+MemAvailable:    2148072 kB
+Buffers:            2228 kB
+Cached:           596140 kB
+SwapCached:       622780 kB
+Active:           613740 kB
+Inactive:         672408 kB
+Active(anon):     336756 kB
+Inactive(anon):   544900 kB
+Active(file):     276984 kB
+Inactive(file):   127508 kB
+Unevictable:      169400 kB
+Mlocked:           27444 kB
+SwapTotal:       3807228 kB
+SwapFree:        1827780 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:               300 kB
+Writeback:             0 kB
+AnonPages:        828824 kB
+Mapped:           404008 kB
+Shmem:            185124 kB
+KReclaimable:      49080 kB
+Slab:             206308 kB
+SReclaimable:      49080 kB
+SUnreclaim:       157228 kB
+KernelStack:       14544 kB
+PageTables:        74464 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711284 kB
+Committed_AS:   20717512 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       49128 kB
+VmallocChunk:          0 kB
+Percpu:             3936 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:     2048 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      158076 kB
+DirectMap2M:     3835904 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 136225
+      nr_active_anon 84189
+      nr_inactive_file 31877
+      nr_active_file 69246
+      nr_unevictable 42350
+      nr_slab_reclaimable 12270
+      nr_slab_unreclaimable 39307
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 10534
+      workingset_refault_anon 3858991
+      workingset_refault_file 3508520
+      workingset_activate_anon 1166465
+      workingset_activate_file 662782
+      workingset_restore_anon 1107680
+      workingset_restore_file 587912
+      workingset_nodereclaim 159139
+      nr_anon_pages 207185
+      nr_mapped    101002
+      nr_file_pages 305287
+      nr_dirty     75
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     46281
+      nr_shmem_hugepages 1
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 5926688
+      nr_vmscan_immediate_reclaim 1
+      nr_dirtied   2017338
+      nr_written   7927217
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 564
+      nr_foll_pin_released 564
+      nr_kernel_stack 14544
+      nr_page_table_pages 18595
+      nr_sec_page_table_pages 0
+      nr_swapcached 155695
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3684
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1644, 3619, 3619, 3619)
+      nr_free_pages 3684
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 2
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     3096
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   3096
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 25
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     319653
+        boost    0
+        min      7642
+        low      9552
+        high     11462
+        spanned  1044480
+        present  470111
+        managed  442424
+        cma      0
+        protection: (0, 0, 1975, 1975, 1975)
+      nr_free_pages 319653
+      nr_zone_inactive_anon 29385
+      nr_zone_active_anon 29945
+      nr_zone_inactive_file 6249
+      nr_zone_active_file 18181
+      nr_zone_unevictable 18788
+      nr_zone_write_pending 35
+      nr_mlock     4
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     60218212
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   60218212
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 1153
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 3776
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     158503
+        boost    0
+        min      9183
+        low      11478
+        high     13773
+        spanned  524288
+        present  524288
+        managed  505764
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 158503
+      nr_zone_inactive_anon 106840
+      nr_zone_active_anon 54242
+      nr_zone_inactive_file 25628
+      nr_zone_active_file 51065
+      nr_zone_unevictable 23562
+      nr_zone_write_pending 40
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     69627762
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2124
+      numa_local   69627762
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 1897
+              high:  5739
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 705
+              high:  5739
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                72      page-faults                                                           
+                71      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.004614984 seconds time elapsed
+
+       0.000685000 seconds user
+       0.002740000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.5Gi       1.9Gi       230Mi       681Mi       2.1Gi
+Swap:          3.6Gi       1.8Gi       1.8Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 0  4 1878620 1983156   3856 694016 4719 4127  9283  5574 4894   34 25 12 23 40  0  0
+ 1  1 1878620 1982904   3888 697200  288    0  3136   144 2897 4366  2  5 35 57  0  0
+ 2  1 1878620 1982904   3896 698044  176    0  1048   596 2780 4276  3  4 41 53  0  0
+ 0  3 1878364 1970120   3900 702588  552    0  3712     8 2376 3945  5  5 10 80  0  0
+ 0  5 1878364 1963076   4964 707560  812    0  4892     0 2152 3762  3  4  0 93  0  0
+MemTotal:        3808112 kB
+MemFree:         1963076 kB
+MemAvailable:    2194268 kB
+Buffers:            4964 kB
+Cached:           658420 kB
+SwapCached:       363568 kB
+Active:           808896 kB
+Inactive:         537456 kB
+Active(anon):     592844 kB
+Inactive(anon):   338568 kB
+Active(file):     216052 kB
+Inactive(file):   198888 kB
+Unevictable:       72428 kB
+Mlocked:           27444 kB
+SwapTotal:       3807228 kB
+SwapFree:        1928864 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:             11132 kB
+Writeback:             0 kB
+AnonPages:        722852 kB
+Mapped:           340556 kB
+Shmem:            239468 kB
+KReclaimable:      49140 kB
+Slab:             206640 kB
+SReclaimable:      49140 kB
+SUnreclaim:       157500 kB
+KernelStack:       14912 kB
+PageTables:        75112 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711284 kB
+Committed_AS:   20965872 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       49496 kB
+VmallocChunk:          0 kB
+Percpu:             3936 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    43008 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      158076 kB
+DirectMap2M:     3835904 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 84642
+      nr_active_anon 148211
+      nr_inactive_file 49722
+      nr_active_file 54013
+      nr_unevictable 18107
+      nr_slab_reclaimable 12285
+      nr_slab_unreclaimable 39375
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 9731
+      workingset_refault_anon 3946192
+      workingset_refault_file 3605957
+      workingset_activate_anon 1179225
+      workingset_activate_file 668641
+      workingset_restore_anon 1120079
+      workingset_restore_file 592351
+      workingset_nodereclaim 162993
+      nr_anon_pages 180713
+      nr_mapped    85139
+      nr_file_pages 256738
+      nr_dirty     2783
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     59867
+      nr_shmem_hugepages 21
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 5976288
+      nr_vmscan_immediate_reclaim 1
+      nr_dirtied   2045449
+      nr_written   8002193
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 564
+      nr_foll_pin_released 564
+      nr_kernel_stack 14912
+      nr_page_table_pages 18778
+      nr_sec_page_table_pages 0
+      nr_swapcached 90892
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3682
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1644, 3619, 3619, 3619)
+      nr_free_pages 3682
+      nr_zone_inactive_anon 2
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     3172
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   3172
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 12
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 15
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     349178
+        boost    0
+        min      7642
+        low      9552
+        high     11462
+        spanned  1044480
+        present  470111
+        managed  442424
+        cma      0
+        protection: (0, 0, 1975, 1975, 1975)
+      nr_free_pages 349178
+      nr_zone_inactive_anon 33539
+      nr_zone_active_anon 19970
+      nr_zone_inactive_file 7026
+      nr_zone_active_file 5905
+      nr_zone_unevictable 7669
+      nr_zone_write_pending 34
+      nr_mlock     4
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     61594862
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   61594862
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 259
+              high:  4839
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 4397
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     137909
+        boost    0
+        min      9183
+        low      11478
+        high     13773
+        spanned  524288
+        present  524288
+        managed  505764
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 137909
+      nr_zone_inactive_anon 51101
+      nr_zone_active_anon 128241
+      nr_zone_inactive_file 42696
+      nr_zone_active_file 48108
+      nr_zone_unevictable 10438
+      nr_zone_write_pending 2749
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     71139816
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2124
+      numa_local   71139816
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 957
+              high:  9275
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 1753
+              high:  6117
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                73      page-faults                                                           
+                73      minor-faults                                                          
+                 0      major-faults                                                          
+
+       5.002146291 seconds time elapsed
+
+       0.000000000 seconds user
+       0.001799000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.2Gi       2.4Gi       181Mi       504Mi       2.5Gi
+Swap:           80Gi       1.5Gi        78Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  0 1616476 2484324   7060 509956 10754 11562 18494 12926 5310   39 31 18 35 15  0  0
+ 2  0 1616476 2483820   7068 510228   44    0   184  2796 3551 3030  4  3 89  5  0  0
+ 0  0 1616476 2481300   7068 510424 1056    0  1504     0 4424 4805  8  8 77  8  0  0
+ 0  0 1616220 2483144   7068 508344  764    0   764     0 3878 3623  3  5 84  8  0  0
+ 0  2 1605980 2434256   7796 529620 4844    0 13540  1388 6048 7407  9 15 47 28  0  0
+MemTotal:        3808128 kB
+MemFree:         2434256 kB
+MemAvailable:    2536720 kB
+Buffers:            7796 kB
+Cached:           487436 kB
+SwapCached:       209872 kB
+Active:           471508 kB
+Inactive:         358072 kB
+Active(anon):     278492 kB
+Inactive(anon):   261636 kB
+Active(file):     193016 kB
+Inactive(file):    96436 kB
+Unevictable:       72972 kB
+Mlocked:           27444 kB
+SwapTotal:      84246520 kB
+SwapFree:       82640540 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:              1416 kB
+Writeback:             0 kB
+AnonPages:        350644 kB
+Mapped:           229348 kB
+Shmem:            197028 kB
+KReclaimable:      42268 kB
+Slab:             198236 kB
+SReclaimable:      42268 kB
+SUnreclaim:       155968 kB
+KernelStack:       14032 kB
+PageTables:        57052 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    86150584 kB
+Committed_AS:   18610772 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       68356 kB
+VmallocChunk:          0 kB
+Percpu:             4192 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    20480 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      178556 kB
+DirectMap2M:     3815424 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 65409
+      nr_active_anon 69644
+      nr_inactive_file 24109
+      nr_active_file 48254
+      nr_unevictable 18243
+      nr_slab_reclaimable 10567
+      nr_slab_unreclaimable 38992
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 5899
+      workingset_refault_anon 2777284
+      workingset_refault_file 2015977
+      workingset_activate_anon 554499
+      workingset_activate_file 270845
+      workingset_restore_anon 512289
+      workingset_restore_file 264665
+      workingset_nodereclaim 109283
+      nr_anon_pages 87640
+      nr_mapped    57358
+      nr_file_pages 176297
+      nr_dirty     354
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     49257
+      nr_shmem_hugepages 10
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 6095736
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   780498
+      nr_written   6788930
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 548
+      nr_foll_pin_released 548
+      nr_kernel_stack 14032
+      nr_page_table_pages 14263
+      nr_sec_page_table_pages 0
+      nr_swapcached 52447
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3684
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3684
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     1695
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   1695
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 1
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 27
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     371926
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 371926
+      nr_zone_inactive_anon 31555
+      nr_zone_active_anon 10283
+      nr_zone_inactive_file 7450
+      nr_zone_active_file 7539
+      nr_zone_unevictable 4600
+      nr_zone_write_pending 40
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     42386367
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   42386367
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 4042
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 4564
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     232954
+        boost    0
+        min      8941
+        low      11176
+        high     13411
+        spanned  524288
+        present  524288
+        managed  494710
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 232954
+      nr_zone_inactive_anon 33875
+      nr_zone_active_anon 59382
+      nr_zone_inactive_file 16659
+      nr_zone_active_file 40715
+      nr_zone_unevictable 13643
+      nr_zone_write_pending 314
+      nr_mlock     6861
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     44170338
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2123
+      numa_local   44170338
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 904
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 1132
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                73      page-faults                                                           
+                72      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.007086757 seconds time elapsed
+
+       0.000000000 seconds user
+       0.002500000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.5Gi       1.9Gi       160Mi       572Mi       2.1Gi
+Swap:           80Gi       1.5Gi        78Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 4  0 1541796 2023140   9580 576860 10792 11327 18033 12609 5126   37 29 17 38 15  0  0
+ 0  0 1541796 2023140   9580 577172  372    0   464     0 2472 4221 11  6 80  3  0  0
+ 0  0 1534628 2022384   9580 577972 1096    0  1824     0 4023 3852 12  7 78  2  0  0
+ 0  0 1534628 2021880   9588 576052  192    0   192   624 2808 5607 14 10 73  3  0  0
+ 0  0 1534372 2021880   9588 576236   20    0   140  1328 1506 2188  2  2 85 11  0  0
+MemTotal:        3808128 kB
+MemFree:         2021880 kB
+MemAvailable:    2207160 kB
+Buffers:            9588 kB
+Cached:           534460 kB
+SwapCached:       600984 kB
+Active:           919940 kB
+Inactive:         251444 kB
+Active(anon):     684156 kB
+Inactive(anon):   114712 kB
+Active(file):     235784 kB
+Inactive(file):   136732 kB
+Unevictable:      141796 kB
+Mlocked:           27444 kB
+SwapTotal:      84246520 kB
+SwapFree:       82712148 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:               904 kB
+Writeback:             0 kB
+AnonPages:        601868 kB
+Mapped:           239864 kB
+Shmem:            162780 kB
+KReclaimable:      41776 kB
+Slab:             197272 kB
+SReclaimable:      41776 kB
+SUnreclaim:       155496 kB
+KernelStack:       13280 kB
+PageTables:        53124 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    86150584 kB
+Committed_AS:   15738136 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       67524 kB
+VmallocChunk:          0 kB
+Percpu:             4192 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:     2048 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      178556 kB
+DirectMap2M:     3815424 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 28678
+      nr_active_anon 171060
+      nr_inactive_file 34183
+      nr_active_file 58946
+      nr_unevictable 35449
+      nr_slab_reclaimable 10444
+      nr_slab_unreclaimable 38874
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 3635
+      workingset_refault_anon 3106684
+      workingset_refault_file 2061007
+      workingset_activate_anon 681769
+      workingset_activate_file 279768
+      workingset_restore_anon 637768
+      workingset_restore_file 272738
+      workingset_nodereclaim 116553
+      nr_anon_pages 150467
+      nr_mapped    59966
+      nr_file_pages 286258
+      nr_dirty     226
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     40695
+      nr_shmem_hugepages 1
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 6501254
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   795667
+      nr_written   7209742
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 552
+      nr_foll_pin_released 552
+      nr_kernel_stack 13280
+      nr_page_table_pages 13281
+      nr_sec_page_table_pages 0
+      nr_swapcached 150246
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3684
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3684
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     1728
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   1728
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 28
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     304021
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 304021
+      nr_zone_inactive_anon 8655
+      nr_zone_active_anon 68083
+      nr_zone_inactive_file 16412
+      nr_zone_active_file 27687
+      nr_zone_unevictable 9708
+      nr_zone_write_pending 120
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     43779761
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   43779761
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3948
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 3723
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     197765
+        boost    0
+        min      8941
+        low      11176
+        high     13411
+        spanned  524288
+        present  524288
+        managed  494710
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 197765
+      nr_zone_inactive_anon 20023
+      nr_zone_active_anon 102977
+      nr_zone_inactive_file 17771
+      nr_zone_active_file 31259
+      nr_zone_unevictable 25741
+      nr_zone_write_pending 106
+      nr_mlock     6861
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     45486903
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2123
+      numa_local   45486903
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 2626
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 2308
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                71      page-faults                                                           
+                71      minor-faults                                                          
+                 0      major-faults                                                          
+
+       5.004314069 seconds time elapsed
+
+       0.000933000 seconds user
+       0.002800000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.0Gi       2.6Gi       102Mi       344Mi       2.6Gi
+Swap:           80Gi       1.6Gi        78Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  3 1667164 2759528   5320 348376 10678 11776 17788 13039 5150   37 29 17 38 16  0  0
+ 0  3 1651548 2662016   5620 406444 27092    0 73280     0 9261 14845  7 20  9 64  0  0
+ 1  0 1624156 2637572   5620 433704 31032    0 33948     0 6961 8886  3 10 58 29  0  0
+ 0  0 1623644 2637572   5628 433624  984    0   984    36 3872 3337  3  4 89  4  0  0
+ 0  1 1623644 2636816   5628 430756 2160    0  2364     0 4060 3633  3  6 84  8  0  0
+MemTotal:        3808128 kB
+MemFree:         2636816 kB
+MemAvailable:    2696892 kB
+Buffers:            5628 kB
+Cached:           390180 kB
+SwapCached:       221452 kB
+Active:           394068 kB
+Inactive:         230904 kB
+Active(anon):     233816 kB
+Inactive(anon):   143252 kB
+Active(file):     160252 kB
+Inactive(file):    87652 kB
+Unevictable:       97492 kB
+Mlocked:           27444 kB
+SwapTotal:      84246520 kB
+SwapFree:       82622876 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:              1488 kB
+Writeback:             0 kB
+AnonPages:        256116 kB
+Mapped:           194996 kB
+Shmem:            139136 kB
+KReclaimable:      40592 kB
+Slab:             196056 kB
+SReclaimable:      40592 kB
+SUnreclaim:       155464 kB
+KernelStack:       13296 kB
+PageTables:        53152 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    86150584 kB
+Committed_AS:   15744792 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       67508 kB
+VmallocChunk:          0 kB
+Percpu:             4192 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:     2048 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      178556 kB
+DirectMap2M:     3815424 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 35813
+      nr_active_anon 58454
+      nr_inactive_file 21913
+      nr_active_file 40063
+      nr_unevictable 24373
+      nr_slab_reclaimable 10148
+      nr_slab_unreclaimable 38866
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 4137
+      workingset_refault_anon 3163564
+      workingset_refault_file 2084133
+      workingset_activate_anon 695916
+      workingset_activate_file 283560
+      workingset_restore_anon 650506
+      workingset_restore_file 276418
+      workingset_nodereclaim 124147
+      nr_anon_pages 64029
+      nr_mapped    48749
+      nr_file_pages 154294
+      nr_dirty     372
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     34784
+      nr_shmem_hugepages 1
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 6914997
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   801329
+      nr_written   7629001
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 552
+      nr_foll_pin_released 552
+      nr_kernel_stack 13296
+      nr_page_table_pages 13267
+      nr_sec_page_table_pages 0
+      nr_swapcached 55342
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3681
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3681
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     1763
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   1763
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 31
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     387803
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 387803
+      nr_zone_inactive_anon 11215
+      nr_zone_active_anon 15749
+      nr_zone_inactive_file 8244
+      nr_zone_active_file 6790
+      nr_zone_unevictable 9147
+      nr_zone_write_pending 136
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     44299209
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   44299209
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 214
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 3403
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     267720
+        boost    0
+        min      8941
+        low      11176
+        high     13411
+        spanned  524288
+        present  524288
+        managed  494710
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 267720
+      nr_zone_inactive_anon 24598
+      nr_zone_active_anon 42705
+      nr_zone_inactive_file 13669
+      nr_zone_active_file 33273
+      nr_zone_unevictable 15226
+      nr_zone_write_pending 236
+      nr_mlock     6861
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     46120238
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2123
+      numa_local   46120238
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 1974
+              high:  15264
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 1268
+              high:  13357
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                72      page-faults                                                           
+                71      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.005766287 seconds time elapsed
+
+       0.001626000 seconds user
+       0.001626000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.3Gi       2.0Gi       188Mi       832Mi       2.4Gi
+Swap:           80Gi        91Mi        80Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 1  0  93612 2061472  30976 821828 10285 15201 14488 15593 2253   17  8  9 64 19  0  0
+ 1  0  93612 2061340  31000 822192    0    0   148     0  602  779  2  2 95  2  0  0
+ 0  0  93612 2061088  31008 822448    0    0     0    16  272  407  1  1 98  1  0  0
+ 1  0  93612 2065436  31008 820336    0    0     0     0  305  392  1  1 99  0  0  0
+ 1  0  93612 2065436  31008 820336    0    0     0     0  214  273  1  1 99  0  0  0
+MemTotal:        3808120 kB
+MemFree:         2065436 kB
+MemAvailable:    2487908 kB
+Buffers:           31008 kB
+Cached:           778152 kB
+SwapCached:        36432 kB
+Active:           643664 kB
+Inactive:         593028 kB
+Active(anon):     300304 kB
+Inactive(anon):   326884 kB
+Active(file):     343360 kB
+Inactive(file):   266144 kB
+Unevictable:      108720 kB
+Mlocked:           27428 kB
+SwapTotal:      84246520 kB
+SwapFree:       84152908 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:               656 kB
+Writeback:             0 kB
+AnonPages:        524496 kB
+Mapped:           244120 kB
+Shmem:            190904 kB
+KReclaimable:      42184 kB
+Slab:             184572 kB
+SReclaimable:      42184 kB
+SUnreclaim:       142388 kB
+KernelStack:        9696 kB
+PageTables:        18404 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    86150580 kB
+Committed_AS:    4700456 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       63572 kB
+VmallocChunk:          0 kB
+Percpu:             3520 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    67584 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      211324 kB
+DirectMap2M:     2734080 kB
+DirectMap1G:     3145728 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 81721
+      nr_active_anon 75097
+      nr_inactive_file 66536
+      nr_active_file 85840
+      nr_unevictable 27692
+      nr_slab_reclaimable 10546
+      nr_slab_unreclaimable 35597
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 1982
+      workingset_refault_anon 144918
+      workingset_refault_file 24851
+      workingset_activate_anon 127759
+      workingset_activate_file 10966
+      workingset_restore_anon 127622
+      workingset_restore_file 8932
+      workingset_nodereclaim 18896
+      nr_anon_pages 131124
+      nr_mapped    61030
+      nr_file_pages 211914
+      nr_dirty     164
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     48238
+      nr_shmem_hugepages 34
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 1417926
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   32190
+      nr_written   1449900
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 526
+      nr_foll_pin_released 526
+      nr_kernel_stack 9696
+      nr_page_table_pages 4601
+      nr_sec_page_table_pages 0
+      nr_swapcached 9108
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3686
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3686
+      nr_zone_inactive_anon 4
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 5
+      nr_zone_active_file 12
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     50
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   50
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 5
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     285386
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 285386
+      nr_zone_inactive_anon 55127
+      nr_zone_active_anon 45733
+      nr_zone_inactive_file 23128
+      nr_zone_active_file 12946
+      nr_zone_unevictable 16309
+      nr_zone_write_pending 48
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     1736989
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   1736989
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 581
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 957
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     226263
+        boost    0
+        min      8941
+        low      11176
+        high     13411
+        spanned  524288
+        present  524288
+        managed  494708
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 226263
+      nr_zone_inactive_anon 26590
+      nr_zone_active_anon 29364
+      nr_zone_inactive_file 43403
+      nr_zone_active_file 72882
+      nr_zone_unevictable 11383
+      nr_zone_write_pending 116
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     2848081
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2126
+      numa_local   2848081
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 5011
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 947
+              high:  5651
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                72      page-faults                                                           
+                71      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.005451376 seconds time elapsed
+
+       0.000000000 seconds user
+       0.003398000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       2.9Gi       169Mi       246Mi       1.1Gi       722Mi
+Swap:          3.6Gi       1.0Gi       2.6Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+10  0 1057824 173080  11460 1109580  373  768  1514  3604 6966   58 58 17 21  4  0  0
+12  0 1057824 149140  11460 1109724    0    0    52     0 6967 8973 90 10  0  0  0  0
+ 7  0 1057824 157708  11584 1104628    0    0   184  2056 8865 10325 86 14  0  0  0  0
+ 5  0 1057824 158468  11592 1100812    0    0    12   108 10013 11238 83 17  0  0  0  0
+ 6  2 1057824 140492  11600 1111136    8    0   248  3548 9689 11479 85 15  0  0  0  0
+MemTotal:        3808128 kB
+MemFree:          140492 kB
+MemAvailable:     707948 kB
+Buffers:           11600 kB
+Cached:           930884 kB
+SwapCached:        57568 kB
+Active:          1833032 kB
+Inactive:        1186952 kB
+Active(anon):    1642100 kB
+Inactive(anon):   697960 kB
+Active(file):     190932 kB
+Inactive(file):   488992 kB
+Unevictable:       96064 kB
+Mlocked:           27476 kB
+SwapTotal:       3807228 kB
+SwapFree:        2749404 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:              1672 kB
+Writeback:            84 kB
+AnonPages:       2159092 kB
+Mapped:           385304 kB
+Shmem:            253808 kB
+KReclaimable:     180252 kB
+Slab:             357224 kB
+SReclaimable:     180252 kB
+SUnreclaim:       176972 kB
+KernelStack:       14696 kB
+PageTables:        42624 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711292 kB
+Committed_AS:   16494232 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       50824 kB
+VmallocChunk:          0 kB
+Percpu:             4000 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:   139264 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      289148 kB
+DirectMap2M:     3704832 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 174490
+      nr_active_anon 410567
+      nr_inactive_file 122248
+      nr_active_file 47733
+      nr_unevictable 24289
+      nr_slab_reclaimable 45063
+      nr_slab_unreclaimable 44243
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 33555
+      workingset_refault_anon 288617
+      workingset_refault_file 589731
+      workingset_activate_anon 106569
+      workingset_activate_file 149299
+      workingset_restore_anon 99669
+      workingset_restore_file 95531
+      workingset_nodereclaim 80697
+      nr_anon_pages 539836
+      nr_mapped    96347
+      nr_file_pages 250328
+      nr_dirty     418
+      nr_writeback 21
+      nr_writeback_temp 0
+      nr_shmem     63746
+      nr_shmem_hugepages 68
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 1144803
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   2834813
+      nr_written   3766300
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 596
+      nr_foll_pin_released 596
+      nr_kernel_stack 14696
+      nr_page_table_pages 10656
+      nr_sec_page_table_pages 0
+      nr_swapcached 14392
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3697
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3697
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     137
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   137
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 8
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 7
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     12713
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 12713
+      nr_zone_inactive_anon 85661
+      nr_zone_active_anon 218489
+      nr_zone_inactive_file 67286
+      nr_zone_active_file 24500
+      nr_zone_unevictable 9101
+      nr_zone_write_pending 89
+      nr_mlock     8
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     47285001
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   47285001
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3614
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 882
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     18289
+        boost    0
+        min      8941
+        low      11176
+        high     13411
+        spanned  524288
+        present  524288
+        managed  494710
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 18289
+      nr_zone_inactive_anon 88829
+      nr_zone_active_anon 192099
+      nr_zone_inactive_file 54941
+      nr_zone_active_file 23233
+      nr_zone_unevictable 15209
+      nr_zone_write_pending 308
+      nr_mlock     6861
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     58049779
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2124
+      numa_local   58049779
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 2207
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 2159
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                73      page-faults                                                           
+                72      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.007316183 seconds time elapsed
+
+       0.000000000 seconds user
+       0.002744000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.6Gi       1.9Gi       161Mi       559Mi       2.0Gi
+Swap:          3.6Gi       1.9Gi       1.7Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 5  0 2035744 1987444   4228 569088  429  945  1589  3627 6903   61 59 17 20  3  0  0
+ 1  2 2023200 1977644   4904 571444 12848    0 15828    44 10669 28544 57 25  5 13  0  0
+ 1  3 2011168 1950428   5040 572880 13184    0 14720     0 8822 26411 61 24  4 11  0  0
+ 4  0 1998112 1910612   5172 572848 13932    0 14592    68 9825 26575 62 23  4 11  0  0
+ 4  2 1983264 1881884   5172 573272 15004    0 15236     0 11579 26232 62 26  3  8  0  0
+MemTotal:        3808128 kB
+MemFree:         1881884 kB
+MemAvailable:    2023672 kB
+Buffers:            5172 kB
+Cached:           463600 kB
+SwapCached:       130296 kB
+Active:           694928 kB
+Inactive:         593964 kB
+Active(anon):     515924 kB
+Inactive(anon):   477892 kB
+Active(file):     179004 kB
+Inactive(file):   116072 kB
+Unevictable:      156516 kB
+Mlocked:           27476 kB
+SwapTotal:       3807228 kB
+SwapFree:        1823964 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:             14044 kB
+Writeback:             0 kB
+AnonPages:        953248 kB
+Mapped:           214308 kB
+Shmem:            164944 kB
+KReclaimable:     109672 kB
+Slab:             283812 kB
+SReclaimable:     109672 kB
+SUnreclaim:       174140 kB
+KernelStack:       15136 kB
+PageTables:        43516 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711292 kB
+Committed_AS:   18166472 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       51232 kB
+VmallocChunk:          0 kB
+Percpu:             4000 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    96256 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      289148 kB
+DirectMap2M:     3704832 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 119473
+      nr_active_anon 129002
+      nr_inactive_file 29018
+      nr_active_file 44751
+      nr_unevictable 39129
+      nr_slab_reclaimable 27418
+      nr_slab_unreclaimable 43535
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 24094
+      workingset_refault_anon 429889
+      workingset_refault_file 731220
+      workingset_activate_anon 196709
+      workingset_activate_file 207262
+      workingset_restore_anon 187082
+      workingset_restore_file 149316
+      workingset_nodereclaim 101351
+      nr_anon_pages 238333
+      nr_mapped    53577
+      nr_file_pages 149767
+      nr_dirty     3511
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     41236
+      nr_shmem_hugepages 47
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 1572284
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   2947989
+      nr_written   4293713
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 604
+      nr_foll_pin_released 604
+      nr_kernel_stack 15136
+      nr_page_table_pages 10879
+      nr_sec_page_table_pages 0
+      nr_swapcached 32574
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3684
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3684
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 2
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     358
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   358
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 26
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     334528
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 334528
+      nr_zone_inactive_anon 32361
+      nr_zone_active_anon 26307
+      nr_zone_inactive_file 3306
+      nr_zone_active_file 15094
+      nr_zone_unevictable 16593
+      nr_zone_write_pending 813
+      nr_mlock     8
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     50879662
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   50879662
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3297
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 3612
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     132196
+        boost    0
+        min      8941
+        low      11176
+        high     13411
+        spanned  524288
+        present  524288
+        managed  494710
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 132196
+      nr_zone_inactive_anon 87112
+      nr_zone_active_anon 102693
+      nr_zone_inactive_file 25712
+      nr_zone_active_file 29657
+      nr_zone_unevictable 22536
+      nr_zone_write_pending 2698
+      nr_mlock     6861
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     64657945
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2124
+      numa_local   64657945
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 1792
+              high:  11048
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 470
+              high:  17348
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                73      page-faults                                                           
+                72      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.008336077 seconds time elapsed
+
+       0.000000000 seconds user
+       0.002535000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       842Mi       2.6Gi       127Mi       573Mi       2.8Gi
+Swap:          3.6Gi       669Mi       3.0Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  0 685312 2726184   8528 578744 1119 1593  2357  1956 4526   22 21  8 66  5  0  0
+ 1  0 685312 2721836   8528 562696    0    0     0     0  336  411  2  1 97  1  0  0
+ 1  0 685312 2721836   8528 562888    0    0     0     0  426  428  2  1 97  1  0  0
+ 0  0 685312 2727728   8536 563084   88    0   196   216 2514 1715  2  3 95  1  0  0
+ 0  0 685312 2727728   8536 562828   20    0    20     0 2704 1785  1  2 96  1  0  0
+MemTotal:        3808128 kB
+MemFree:         2727728 kB
+MemAvailable:    2946648 kB
+Buffers:            8536 kB
+Cached:           525668 kB
+SwapCached:        82684 kB
+Active:           367180 kB
+Inactive:         282832 kB
+Active(anon):     108528 kB
+Inactive(anon):   135084 kB
+Active(file):     258652 kB
+Inactive(file):   147748 kB
+Unevictable:       60840 kB
+Mlocked:           27428 kB
+SwapTotal:       3807228 kB
+SwapFree:        3121916 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:               196 kB
+Writeback:             0 kB
+AnonPages:        171336 kB
+Mapped:            85328 kB
+Shmem:            119052 kB
+KReclaimable:      41288 kB
+Slab:             196336 kB
+SReclaimable:      41288 kB
+SUnreclaim:       155048 kB
+KernelStack:        9952 kB
+PageTables:        19016 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711292 kB
+Committed_AS:    5124576 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       45800 kB
+VmallocChunk:          0 kB
+Percpu:             5056 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    16384 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      201084 kB
+DirectMap2M:     3792896 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 33771
+      nr_active_anon 27132
+      nr_inactive_file 36937
+      nr_active_file 64663
+      nr_unevictable 15210
+      nr_slab_reclaimable 10322
+      nr_slab_unreclaimable 38762
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 5918
+      workingset_refault_anon 717118
+      workingset_refault_file 342991
+      workingset_activate_anon 324870
+      workingset_activate_file 94222
+      workingset_restore_anon 303878
+      workingset_restore_file 87166
+      workingset_nodereclaim 20607
+      nr_anon_pages 42813
+      nr_mapped    21332
+      nr_file_pages 154222
+      nr_dirty     49
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     29763
+      nr_shmem_hugepages 8
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 1295782
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   281834
+      nr_written   1567301
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 554
+      nr_foll_pin_released 554
+      nr_kernel_stack 9952
+      nr_page_table_pages 4754
+      nr_sec_page_table_pages 0
+      nr_swapcached 20671
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3710
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3710
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     648
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   648
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 2
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     420269
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 420269
+      nr_zone_inactive_anon 13720
+      nr_zone_active_anon 1998
+      nr_zone_inactive_file 2320
+      nr_zone_active_file 2886
+      nr_zone_unevictable 2048
+      nr_zone_write_pending 3
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     18417375
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   18417375
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 1773
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 3261
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     257953
+        boost    0
+        min      8941
+        low      11176
+        high     13411
+        spanned  524288
+        present  524288
+        managed  494710
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 257953
+      nr_zone_inactive_anon 20051
+      nr_zone_active_anon 25134
+      nr_zone_inactive_file 34617
+      nr_zone_active_file 61777
+      nr_zone_unevictable 13162
+      nr_zone_write_pending 46
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     20501087
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2123
+      numa_local   20501087
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 1187
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 4470
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                72      page-faults                                                           
+                71      minor-faults                                                          
+                 1      major-faults                                                          
+
+       5.004785001 seconds time elapsed
+
+       0.000000000 seconds user
+       0.003226000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       987Mi       2.3Gi       139Mi       735Mi       2.7Gi
+Swap:          3.6Gi       659Mi       3.0Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  1 675328 2423148  26608 730468 1118 1580  2390  1943 4512   22 21  8 66  5  0  0
+ 0  0 675328 2429292  26608 730884    0    0     0     0 2900 2440 13  5 80  3  0  0
+ 0  0 675328 2430316  26608 726996    8    0     8     0 3564 3326 12  5 78  5  0  0
+ 0  1 675328 2439532  26616 722628    0    0     0    16 3660 2774 10  4 82  3  0  0
+ 0  0 675328 2395772  26616 761124  100    0   100     0 7751 6278 21 16 58  6  0  0
+MemTotal:        3808128 kB
+MemFree:         2395772 kB
+MemAvailable:    2765628 kB
+Buffers:           26616 kB
+Cached:           719032 kB
+SwapCached:       100364 kB
+Active:           578780 kB
+Inactive:         316608 kB
+Active(anon):     200952 kB
+Inactive(anon):   135456 kB
+Active(file):     377828 kB
+Inactive(file):   181152 kB
+Unevictable:      116560 kB
+Mlocked:           27428 kB
+SwapTotal:       3807228 kB
+SwapFree:        3131900 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:              1428 kB
+Writeback:             0 kB
+AnonPages:        258616 kB
+Mapped:           199116 kB
+Shmem:            177916 kB
+KReclaimable:      42092 kB
+Slab:             197164 kB
+SReclaimable:      42092 kB
+SUnreclaim:       155072 kB
+KernelStack:       10432 kB
+PageTables:        20068 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711292 kB
+Committed_AS:    5448572 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       46432 kB
+VmallocChunk:          0 kB
+Percpu:             5056 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    65536 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      201084 kB
+DirectMap2M:     3792896 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 33864
+      nr_active_anon 50238
+      nr_inactive_file 45288
+      nr_active_file 94457
+      nr_unevictable 29652
+      nr_slab_reclaimable 10523
+      nr_slab_unreclaimable 38768
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 5340
+      workingset_refault_anon 719942
+      workingset_refault_file 357013
+      workingset_activate_anon 325737
+      workingset_activate_file 95116
+      workingset_restore_anon 304745
+      workingset_restore_file 88044
+      workingset_nodereclaim 20607
+      nr_anon_pages 64654
+      nr_mapped    49779
+      nr_file_pages 212527
+      nr_dirty     357
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     45503
+      nr_shmem_hugepages 34
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 1295782
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   284914
+      nr_written   1570072
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 556
+      nr_foll_pin_released 556
+      nr_kernel_stack 10432
+      nr_page_table_pages 5017
+      nr_sec_page_table_pages 0
+      nr_swapcached 25091
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3710
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3710
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     648
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   648
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 2
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     403528
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 403528
+      nr_zone_inactive_anon 13686
+      nr_zone_active_anon 1997
+      nr_zone_inactive_file 5014
+      nr_zone_active_file 2898
+      nr_zone_unevictable 12800
+      nr_zone_write_pending 23
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     18658994
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   18658994
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 4629
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 3214
+              high:  4990
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     190681
+        boost    512
+        min      9453
+        low      11688
+        high     13923
+        spanned  524288
+        present  524288
+        managed  494710
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 190681
+      nr_zone_inactive_anon 20178
+      nr_zone_active_anon 48241
+      nr_zone_inactive_file 40274
+      nr_zone_active_file 91559
+      nr_zone_unevictable 16852
+      nr_zone_write_pending 334
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     20830438
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2123
+      numa_local   20830438
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 4900
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 4969
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                70      page-faults                                                           
+                70      minor-faults                                                          
+                 0      major-faults                                                          
+
+       5.002308307 seconds time elapsed
+
+       0.000000000 seconds user
+       0.001972000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.1Gi       2.0Gi       161Mi       1.0Gi       2.6Gi
+Swap:          3.6Gi       646Mi       3.0Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  0 661504 2119580  62588 994972 1026 1443  2251  1810 4741   27 23  9 63  4  0  0
+ 0  0 661504 2119580  62588 987120    0    0     0   220 2971 1959  2  3 93  3  0  0
+ 0  0 661504 2119580  62588 987084   12    0    12     0 4842 2435  3  3 95  0  0  0
+ 0  0 661504 2127772  62588 986804    0    0     0     0 4737 2252  1  2 97  1  0  0
+ 2  0 661504 2123676  62588 987076    0    0     0     0 4648 2196  1  2 97  0  0  0
+MemTotal:        3808128 kB
+MemFree:         2123676 kB
+MemAvailable:    2704072 kB
+Buffers:           62588 kB
+Cached:           911080 kB
+SwapCached:       104656 kB
+Active:           724492 kB
+Inactive:         451680 kB
+Active(anon):     232824 kB
+Inactive(anon):   135484 kB
+Active(file):     491668 kB
+Inactive(file):   316196 kB
+Unevictable:       89140 kB
+Mlocked:           27428 kB
+SwapTotal:       3807228 kB
+SwapFree:        3145724 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:                 4 kB
+Writeback:             0 kB
+AnonPages:        283028 kB
+Mapped:           213060 kB
+Shmem:            157052 kB
+KReclaimable:      75996 kB
+Slab:             232208 kB
+SReclaimable:      75996 kB
+SUnreclaim:       156212 kB
+KernelStack:       10416 kB
+PageTables:        20464 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711292 kB
+Committed_AS:    5493732 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       46340 kB
+VmallocChunk:          0 kB
+Percpu:             5056 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:    38912 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      201084 kB
+DirectMap2M:     3792896 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 33871
+      nr_active_anon 58227
+      nr_inactive_file 79049
+      nr_active_file 122917
+      nr_unevictable 23308
+      nr_slab_reclaimable 18999
+      nr_slab_unreclaimable 39053
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 3587
+      workingset_refault_anon 721231
+      workingset_refault_file 360251
+      workingset_activate_anon 325905
+      workingset_activate_file 95220
+      workingset_restore_anon 304912
+      workingset_restore_file 88087
+      workingset_nodereclaim 20607
+      nr_anon_pages 70757
+      nr_mapped    53265
+      nr_file_pages 270599
+      nr_dirty     1
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     40281
+      nr_shmem_hugepages 21
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 1295782
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   329035
+      nr_written   1598846
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 560
+      nr_foll_pin_released 560
+      nr_kernel_stack 10416
+      nr_page_table_pages 5116
+      nr_sec_page_table_pages 0
+      nr_swapcached 26164
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3710
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1696, 3619, 3619, 3619)
+      nr_free_pages 3710
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     648
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   648
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 2
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     390322
+        boost    0
+        min      7884
+        low      9855
+        high     11826
+        spanned  1044480
+        present  470111
+        managed  453482
+        cma      0
+        protection: (0, 0, 1923, 1923, 1923)
+      nr_free_pages 390322
+      nr_zone_inactive_anon 13684
+      nr_zone_active_anon 2524
+      nr_zone_inactive_file 16384
+      nr_zone_active_file 4723
+      nr_zone_unevictable 5744
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     19556367
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   19556367
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3057
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 3270
+              high:  4927
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     136887
+        boost    14336
+        min      23277
+        low      25512
+        high     27747
+        spanned  524288
+        present  524288
+        managed  494710
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 136887
+      nr_zone_inactive_anon 20187
+      nr_zone_active_anon 55697
+      nr_zone_inactive_file 62665
+      nr_zone_active_file 118194
+      nr_zone_unevictable 17570
+      nr_zone_write_pending 1
+      nr_mlock     6857
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     21947110
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2123
+      numa_local   21947110
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3987
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 2235
+              high:  5588
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+
+ Performance counter stats for 'sleep 5':
+
+                73      page-faults                                                           
+                73      minor-faults                                                          
+                 0      major-faults                                                          
+
+       5.003183131 seconds time elapsed
+
+       0.000000000 seconds user
+       0.003036000 seconds sys
+
+
+./check_mem.sh: line 20: /home/jrrosenbum/bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home/jrrosenbum/bcc/tools/pagefaults: No such file or directory

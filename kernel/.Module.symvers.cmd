@@ -1,0 +1,1 @@
+savedcmd_/home/jrrosenbum/RAMI/kernel/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/jrrosenbum/RAMI/kernel/Module.symvers -T /home/jrrosenbum/RAMI/kernel/modules.order -i Module.symvers -e 

@@ -1,0 +1,278 @@
+Logging started at ()
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       1.3Gi       2.1Gi       220Mi       783Mi       2.3Gi
+Swap:          3.6Gi       961Mi       2.7Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  0 984320 2169532 203204 598928  990 1395  2465  2025 1767  324 13 20 63  5  0  0
+ 0  0 984064 2169292 203216 599728  248    0   780   264 2519 2915 29  4 61  6  0  0
+ 2  0 984064 2169292 203216 599792    4    0     4     0 2095 2289 26  3 69  3  0  0
+ 0  0 984064 2169052 203216 600304   24    0    24     0 2285 2548 28  2 68  2  0  0
+ 0  0 984064 2169052 203216 599792    0    0     0     0 1992 2121 26  3 69  3  0  0
+MemTotal:        3808112 kB
+MemFree:         2169052 kB
+MemAvailable:    2459784 kB
+Buffers:          203216 kB
+Cached:           470388 kB
+SwapCached:       212256 kB
+Active:           460920 kB
+Inactive:         419848 kB
+Active(anon):     272160 kB
+Inactive(anon):   170172 kB
+Active(file):     188760 kB
+Inactive(file):   249676 kB
+Unevictable:      197160 kB
+Mlocked:           27556 kB
+SwapTotal:       3807228 kB
+SwapFree:        2823164 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:             20280 kB
+Writeback:             0 kB
+AnonPages:        389652 kB
+Mapped:           129184 kB
+Shmem:            226400 kB
+KReclaimable:     129420 kB
+Slab:             367204 kB
+SReclaimable:     129420 kB
+SUnreclaim:       237784 kB
+KernelStack:       10336 kB
+PageTables:        28012 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     5711284 kB
+Committed_AS:    5468380 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       47900 kB
+VmallocChunk:          0 kB
+Percpu:             3792 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:   139264 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      207228 kB
+DirectMap2M:     3786752 kB
+DirectMap1G:     2097152 kB
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 42543
+      nr_active_anon 68040
+      nr_inactive_file 62419
+      nr_active_file 47190
+      nr_unevictable 49290
+      nr_slab_reclaimable 32355
+      nr_slab_unreclaimable 59446
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 9174
+      workingset_refault_anon 1004644
+      workingset_refault_file 539173
+      workingset_activate_anon 564532
+      workingset_activate_file 110768
+      workingset_restore_anon 549166
+      workingset_restore_file 81936
+      workingset_nodereclaim 81076
+      nr_anon_pages 97392
+      nr_mapped    32296
+      nr_file_pages 221465
+      nr_dirty     5070
+      nr_writeback 0
+      nr_writeback_temp 0
+      nr_shmem     56600
+      nr_shmem_hugepages 68
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_vmscan_write 3315132
+      nr_vmscan_immediate_reclaim 0
+      nr_dirtied   1421379
+      nr_written   4733197
+      nr_throttled_written 0
+      nr_kernel_misc_reclaimable 0
+      nr_foll_pin_acquired 748
+      nr_foll_pin_released 748
+      nr_kernel_stack 10336
+      nr_page_table_pages 7003
+      nr_sec_page_table_pages 0
+      nr_swapcached 53064
+      pgpromote_success 0
+      pgpromote_candidate 0
+      pgdemote_kswapd 0
+      pgdemote_direct 0
+      pgdemote_khugepaged 0
+  pages free     3688
+        boost    0
+        min      69
+        low      86
+        high     103
+        spanned  4095
+        present  3996
+        managed  3840
+        cma      0
+        protection: (0, 1644, 3619, 3619, 3619)
+      nr_free_pages 3688
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     860
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   860
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 0
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+    cpu: 1
+              count: 24
+              high:  43
+              batch: 1
+  vm stats threshold: 4
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     309535
+        boost    512
+        min      8154
+        low      10064
+        high     11974
+        spanned  1044480
+        present  470111
+        managed  442424
+        cma      0
+        protection: (0, 0, 1975, 1975, 1975)
+      nr_free_pages 309535
+      nr_zone_inactive_anon 7640
+      nr_zone_active_anon 17851
+      nr_zone_inactive_file 34058
+      nr_zone_active_file 14813
+      nr_zone_unevictable 13939
+      nr_zone_write_pending 5061
+      nr_mlock     0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     88564398
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 1
+      numa_local   88564398
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 4229
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 4776
+              high:  4776
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     229040
+        boost    512
+        min      9695
+        low      11990
+        high     14285
+        spanned  524288
+        present  524288
+        managed  505764
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 229040
+      nr_zone_inactive_anon 34903
+      nr_zone_active_anon 50189
+      nr_zone_inactive_file 28361
+      nr_zone_active_file 32377
+      nr_zone_unevictable 35351
+      nr_zone_write_pending 9
+      nr_mlock     6889
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      nr_unaccepted 0
+      numa_hit     80613525
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 2126
+      numa_local   80613525
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 3603
+              high:  5739
+              batch: 63
+  vm stats threshold: 20
+    cpu: 1
+              count: 551
+              high:  5739
+              batch: 63
+  vm stats threshold: 20
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        boost    0
+        min      32
+        low      32
+        high     32
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        boost    0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        cma      0
+        protection: (0, 0, 0, 0, 0)
+Error:
+Access to performance monitoring and observability operations is limited.
+Consider adjusting /proc/sys/kernel/perf_event_paranoid setting to open
+access to performance monitoring and observability operations for processes
+without CAP_PERFMON, CAP_SYS_PTRACE or CAP_SYS_ADMIN Linux capability.
+More information can be found at 'Perf events and tool security' document:
+https://www.kernel.org/doc/html/latest/admin-guide/perf-security.html
+perf_event_paranoid setting is 4:
+  -1: Allow use of (almost) all events by all users
+      Ignore mlock limit after perf_event_mlock_kb without CAP_IPC_LOCK
+>= 0: Disallow raw and ftrace function tracepoint access
+>= 1: Disallow CPU event access
+>= 2: Disallow kernel profiling
+To make the adjusted perf_event_paranoid setting permanent preserve it
+in /etc/sysctl.conf (e.g. kernel.perf_event_paranoid = <setting>)
+./check_mem.sh: line 20: /home//bcc/tools/memleak: No such file or directory
+./check_mem.sh: line 22: /home//bcc/tools/pagefaults: No such file or directory

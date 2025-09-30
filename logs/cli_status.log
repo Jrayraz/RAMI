@@ -1,0 +1,3 @@
+RAMI CLI Commands:
+  ram-pool <size>    - Deduplicate RAM pool (in GB)
+  resolve <block>    - Resolve reference block to original

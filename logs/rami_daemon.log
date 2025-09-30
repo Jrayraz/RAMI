@@ -1,0 +1,8 @@
+[DEBUG] rami_deduplication_init called with storage_path: /mnt/rami_pool
+[DEBUG] Persistent index filepath: /mnt/rami_pool/index.bin
+[DEBUG] Persistent table size: 952028, File size: 45697344
+[DEBUG] Persistent index file opened with fd: 4
+[DEBUG] Persistent index file ftruncated to size: 45697344
+[DEBUG] Persistent hash table mmapped at: 0x709d9cc00000
+Loaded existing persistent hash table from /mnt/rami_pool/index.bin
+[DEBUG] Deduplication initialization successful.
